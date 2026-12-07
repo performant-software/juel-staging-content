@@ -1,0 +1,7 @@
+# Send www visitors to the main address.
+# The site build adds this file to the end of the FairData Sites netlify.toml.
+[[redirects]]
+  from = "https://www.jeffersonsuniversity.org/*"
+  to = "https://jeffersonsuniversity.org/:splat"
+  status = 301
+  force = true
