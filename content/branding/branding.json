@@ -18,6 +18,9 @@
   "footer": {
     "custom": true,
     "allow_login": false,
+    "terms_url": "/en/pages/Terms",
+    "privacy_url": "/en/pages/Privacy",
+    "accessibility_url": "/en/pages/Accessibility",
     "custom_content": {
       "background": "primary",
       "text": "",
